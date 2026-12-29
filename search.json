@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Communis Notitia",
+    "section": "",
+    "text": "Partituras gráficas, improviso e n-gramas: abrindo o caderno\n\n\n\nLinguística\n\nMúsica\n\nCódigo\n\n\n\n\nPost de exemplo mostrando texto, nota de rodapé, equação em LaTeX e bloco de código Python no Quarto.\n\n\n\n\n\n\nDec 25, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/partituras-graficas-improviso-ngramas/index.html",
+    "href": "posts/partituras-graficas-improviso-ngramas/index.html",
+    "title": "Partituras gráficas, improviso e n-gramas: abrindo o caderno",
+    "section": "",
+    "text": "Este é um post de exemplo no Communis Notitia usando Quarto. Para publicar um texto novo, basta criar uma pasta dentro de posts/ com um arquivo index.qmd, escrever em Markdown e dar git push."
+  },
+  {
+    "objectID": "posts/partituras-graficas-improviso-ngramas/index.html#equações-e-notas-de-rodapé",
+    "href": "posts/partituras-graficas-improviso-ngramas/index.html#equações-e-notas-de-rodapé",
+    "title": "Partituras gráficas, improviso e n-gramas: abrindo o caderno",
+    "section": "Equações e notas de rodapé",
+    "text": "Equações e notas de rodapé\nVocê pode inserir equações diretamente em LaTeX, como a probabilidade de um caractere \\(c_i\\) dado um contexto de ordem \\(n-1\\):\n\\[\nP(c_i \\mid c_{i-n+1}^{i-1}) = \\frac{\\text{count}(c_{i-n+1}^i)}{\\text{count}(c_{i-n+1}^{i-1})}\n\\]\nE também adicionar notas de rodapé de forma nativa1."
+  },
+  {
+    "objectID": "posts/partituras-graficas-improviso-ngramas/index.html#bloco-de-código-python",
+    "href": "posts/partituras-graficas-improviso-ngramas/index.html#bloco-de-código-python",
+    "title": "Partituras gráficas, improviso e n-gramas: abrindo o caderno",
+    "section": "Bloco de código Python",
+    "text": "Bloco de código Python\ndef char_ngrams(text: str, n: int = 3) -&gt; list[str]:\n    clean = f\"_{text.strip().lower()}_\"\n    return [clean[i:i+n] for i in range(len(clean) - n + 1)]\n\nprint(char_ngrams(\"sintaxe\", 3))"
+  },
+  {
+    "objectID": "posts/partituras-graficas-improviso-ngramas/index.html#footnotes",
+    "href": "posts/partituras-graficas-improviso-ngramas/index.html#footnotes",
+    "title": "Partituras gráficas, improviso e n-gramas: abrindo o caderno",
+    "section": "Notas de rodapé",
+    "text": "Notas de rodapé\n\n\nEm um site estático gerado com Quarto, toda a formatação de referências bibliográficas (.bib), notas de rodapé e equações é compilada automaticamente.↩︎"
+  }
+]
