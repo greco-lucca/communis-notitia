@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="pt" xml:lang="pt"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Post de exemplo mostrando texto, nota de rodapé, equação em LaTeX e bloco de código Python no Quarto.">
+<meta name="dcterms.date" content="2026-12-25">
+<meta name="description" content="A first note bridging open notation, collective listening, and simple character-level statistical models.">
 
-<title>Partituras gráficas, improviso e n-gramas: abrindo o caderno – Communis Notitia</title>
+<title>Graphic scores, improvisation, and n-grams: opening the notebook – Communis Notitia</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,41 +27,6 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
-}
-/* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -97,17 +63,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "Nenhum resultado",
-    "search-matching-documents-text": "documentos correspondentes",
-    "search-copy-link-title": "Copiar link para a busca",
-    "search-hide-matches-text": "Esconder correspondências adicionais",
-    "search-more-match-text": "mais correspondência neste documento",
-    "search-more-matches-text": "mais correspondências neste documento",
-    "search-clear-button-title": "Limpar",
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancelar",
-    "search-submit-button-title": "Enviar",
-    "search-label": "Procurar"
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
   }
 }</script>
 <style>html,body{background:#FAF8F4;color:#1E1D1B;}</style>
@@ -148,18 +114,18 @@ window.Quarto = {
 <link rel="stylesheet" href="../../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar para o conteúdo principal</a>
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sítio">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Communis Notitia</span>
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -176,7 +142,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
-            <div id="quarto-search" class="" title="Procurar"></div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -189,8 +155,8 @@ window.Quarto = {
     <h2 id="toc-title">Contents</h2>
    
   <ul>
-  <li><a href="#equações-e-notas-de-rodapé" id="toc-equações-e-notas-de-rodapé" class="nav-link active" data-scroll-target="#equações-e-notas-de-rodapé">Equações e notas de rodapé</a></li>
-  <li><a href="#bloco-de-código-python" id="toc-bloco-de-código-python" class="nav-link" data-scroll-target="#bloco-de-código-python">Bloco de código Python</a></li>
+  <li><a href="#equations-and-footnotes" id="toc-equations-and-footnotes" class="nav-link active" data-scroll-target="#equations-and-footnotes">Equations and footnotes</a></li>
+  <li><a href="#python-code-block" id="toc-python-code-block" class="nav-link" data-scroll-target="#python-code-block">Python code block</a></li>
   </ul>
 </nav>
     </div>
@@ -199,17 +165,17 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Partituras gráficas, improviso e n-gramas: abrindo o caderno</h1>
+<h1 class="title">Graphic scores, improvisation, and n-grams: opening the notebook</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">Linguística</div>
-    <div class="quarto-category">Música</div>
-    <div class="quarto-category">Código</div>
+    <div class="quarto-category">Linguistics</div>
+    <div class="quarto-category">Music</div>
+    <div class="quarto-category">Code</div>
   </div>
   </div>
 
 <div>
   <div class="description">
-    Post de exemplo mostrando texto, nota de rodapé, equação em LaTeX e bloco de código Python no Quarto.
+    A first note bridging open notation, collective listening, and simple character-level statistical models.
   </div>
 </div>
 
@@ -218,9 +184,9 @@ window.Quarto = {
 
     
     <div>
-    <div class="quarto-title-meta-heading">Data de Publicação</div>
+    <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">25 de dezembro de 2026</p>
+      <p class="date">December 25, 2026</p>
     </div>
   </div>
   
@@ -232,33 +198,22 @@ window.Quarto = {
 </header>
 
 
-<p>Este é um post de exemplo no <strong>Communis Notitia</strong> usando Quarto. Para publicar um texto novo, basta criar uma pasta dentro de <code>posts/</code> com um arquivo <code>index.qmd</code>, escrever em Markdown e dar <code>git push</code>.</p>
-<section id="equações-e-notas-de-rodapé" class="level2">
-<h2 class="anchored" data-anchor-id="equações-e-notas-de-rodapé">Equações e notas de rodapé</h2>
-<p>Você pode inserir equações diretamente em LaTeX, como a probabilidade de um caractere <span class="math inline">\(c_i\)</span> dado um contexto de ordem <span class="math inline">\(n-1\)</span>:</p>
-<p><span class="math display">\[
-P(c_i \mid c_{i-n+1}^{i-1}) = \frac{\text{count}(c_{i-n+1}^i)}{\text{count}(c_{i-n+1}^{i-1})}
-\]</span></p>
-<p>E também adicionar notas de rodapé de forma nativa<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>.</p>
+<p>This is a sample post in <strong>Communis Notitia</strong> built with Quarto. To publish a new entry, create a folder inside <code>posts/</code> with an <code>index.qmd</code> file, write in Markdown, and run <code>git push</code>.</p>
+<section id="equations-and-footnotes" class="level2">
+<h2 class="anchored" data-anchor-id="equations-and-footnotes">Equations and footnotes</h2>
+<p>You can write equations directly in LaTeX, such as the conditional probability of a character <span class="math inline">\(c_i\)</span> given a context of order <span class="math inline">\(n-1\)</span>:</p>
+<p><span class="math display">\[P(c_i \mid c_{i-n+1}^{i-1}) = \frac{\text{count}(c_{i-n+1}^i)}{\text{count}(c_{i-n+1}^{i-1})}\]</span></p>
+<p>And add footnotes natively[^1].</p>
 </section>
-<section id="bloco-de-código-python" class="level2">
-<h2 class="anchored" data-anchor-id="bloco-de-código-python">Bloco de código Python</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> char_ngrams(text: <span class="bu">str</span>, n: <span class="bu">int</span> <span class="op">=</span> <span class="dv">3</span>) <span class="op">-&gt;</span> <span class="bu">list</span>[<span class="bu">str</span>]:</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    clean <span class="op">=</span> <span class="ss">f"_</span><span class="sc">{</span>text<span class="sc">.</span>strip()<span class="sc">.</span>lower()<span class="sc">}</span><span class="ss">_"</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> [clean[i:i<span class="op">+</span>n] <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="bu">len</span>(clean) <span class="op">-</span> n <span class="op">+</span> <span class="dv">1</span>)]</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(char_ngrams(<span class="st">"sintaxe"</span>, <span class="dv">3</span>))</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="python-code-block" class="level2">
+<h2 class="anchored" data-anchor-id="python-code-block">Python code block</h2>
+<p>```python def char_ngrams(text: str, n: int = 3) -&gt; list[str]: clean = f”<em>{text.strip().lower()}</em>” return [clean[i:i+n] for i in range(len(clean) - n + 1)]</p>
+<p>print(char_ngrams(“syntax”, 3))</p>
 
 
 </section>
 
-
-<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Notas de rodapé</h2>
-
-<ol>
-<li id="fn1"><p>Em um site estático gerado com Quarto, toda a formatação de referências bibliográficas (<code>.bib</code>), notas de rodapé e equações é compilada automaticamente.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-</ol>
-</section></div></main> <!-- /main -->
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -284,12 +239,12 @@ P(c_i \mid c_{i-n+1}^{i-1}) = \frac{\text{count}(c_{i-n+1}^i)}{\text{count}(c_{i
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copiada");
+      button.setAttribute("title", "Copied!");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copiada");
+        button.setAttribute("data-bs-title", "Copied!");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
@@ -757,7 +712,7 @@ P(c_i \mid c_{i-n+1}^{i-1}) = \frac{\text{count}(c_{i-n+1}^i)}{\text{count}(c_{i
   });
   </script>
   <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Código deslocável","output":"Saída deslocável"};
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
