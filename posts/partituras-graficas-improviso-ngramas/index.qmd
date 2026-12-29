@@ -1,31 +1,26 @@
 ---
-title: "Partituras gráficas, improviso e n-gramas: abrindo o caderno"
-description: "Post de exemplo mostrando texto, nota de rodapé, equação em LaTeX e bloco de código Python no Quarto."
+title: "Graphic scores, improvisation, and n-grams: opening the notebook"
+description: "A first note bridging open notation, collective listening, and simple character-level statistical models."
 date: 2026-12-25
-categories: [Linguística, Música, Código]
-lang: pt
+categories: [Linguistics, Music, Code]
+lang: en
 ---
 
-Este é um post de exemplo no **Communis Notitia** usando Quarto. Para publicar um texto novo, basta criar uma pasta dentro de `posts/` com um arquivo `index.qmd`, escrever em Markdown e dar `git push`.
+This is a sample post in **Communis Notitia** built with Quarto. To publish a new entry, create a folder inside `posts/` with an `index.qmd` file, write in Markdown, and run `git push`.
 
-## Equações e notas de rodapé
+## Equations and footnotes
 
-Você pode inserir equações diretamente em LaTeX, como a probabilidade de um caractere $c_i$ dado um contexto de ordem $n-1$:
+You can write equations directly in LaTeX, such as the conditional probability of a character $c_i$ given a context of order $n-1$:
 
-$$
-P(c_i \mid c_{i-n+1}^{i-1}) = \frac{\text{count}(c_{i-n+1}^i)}{\text{count}(c_{i-n+1}^{i-1})}
-$$
+$$P(c_i \mid c_{i-n+1}^{i-1}) = \frac{\text{count}(c_{i-n+1}^i)}{\text{count}(c_{i-n+1}^{i-1})}$$
 
-E também adicionar notas de rodapé de forma nativa[^1].
+And add footnotes natively[^1].
 
-## Bloco de código Python
+## Python code block
 
 ```python
 def char_ngrams(text: str, n: int = 3) -> list[str]:
     clean = f"_{text.strip().lower()}_"
     return [clean[i:i+n] for i in range(len(clean) - n + 1)]
 
-print(char_ngrams("sintaxe", 3))
-```
-
-[^1]: Em um site estático gerado com Quarto, toda a formatação de referências bibliográficas (`.bib`), notas de rodapé e equações é compilada automaticamente.
+print(char_ngrams("syntax", 3))
