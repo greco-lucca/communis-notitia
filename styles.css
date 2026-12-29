@@ -1,3 +1,4 @@
+/* Communis Notitia — Papel & Tinta (override completo do Bootstrap/Cosmo) */
 :root {
   --paper: #FAF8F4;
   --surface: #F2EFE9;
@@ -6,14 +7,27 @@
   --rule: #D8D4CC;
   --wine: #7A2E2E;
   --max-w: 700px;
+
+  /* Sobrescreve variáveis nativas do Bootstrap 5 / Quarto */
+  --bs-body-bg: #FAF8F4;
+  --bs-body-color: #1E1D1B;
+  --bs-body-font-family: 'Newsreader', Georgia, serif;
+  --bs-border-color: #D8D4CC;
+  --bs-link-color: #7A2E2E;
+  --bs-link-hover-color: #5A1E1E;
 }
 
 * {
   box-sizing: border-box;
   border-radius: 0 !important;
+  box-shadow: none !important;
 }
 
-html, body {
+html,
+body,
+#quarto-content,
+.page-columns,
+main.content {
   background-color: var(--paper) !important;
   color: var(--ink) !important;
   font-family: 'Newsreader', Georgia, serif !important;
@@ -22,7 +36,23 @@ html, body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, .navbar-brand {
+/* Remove fundos brancos que o Cosmo coloca em wrappers e cards */
+.page-layout-article .page-columns,
+#quarto-document-content,
+.quarto-title-block,
+.quarto-title-banner,
+.quarto-listing,
+.listing-actions-group,
+section.footnotes,
+.footnotes {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Tipografia */
+h1, h2, h3, h4, h5, h6,
+.navbar-brand,
+.quarto-title .title {
   font-family: 'Newsreader', Georgia, serif !important;
   color: var(--ink) !important;
   letter-spacing: -0.015em;
@@ -39,17 +69,24 @@ a:hover {
   border-bottom-color: var(--wine);
 }
 
-/* Header */
+/* Header / Navbar */
+#quarto-header,
 .navbar {
-  background: var(--paper) !important;
+  background-color: var(--paper) !important;
   border-bottom: 1px solid var(--ink) !important;
-  padding: 16px 0 !important;
-  box-shadow: none !important;
+  padding: 14px 0 !important;
+}
+
+.navbar-container {
+  max-width: var(--max-w) !important;
+  margin: 0 auto !important;
+  padding: 0 24px !important;
 }
 
 .navbar-brand {
   font-weight: 600 !important;
   font-size: 1.4rem !important;
+  color: var(--ink) !important;
   border-bottom: none !important;
 }
 
@@ -63,36 +100,42 @@ a:hover {
 }
 
 .navbar-nav .nav-link:hover {
-  text-decoration: underline;
+  text-decoration: underline !important;
 }
 
 /* Coluna estreita centralizada */
 #quarto-content {
-  max-width: var(--max-w);
-  margin: 0 auto;
-  padding-top: 24px;
+  max-width: var(--max-w) !important;
+  margin: 0 auto !important;
+  padding: 32px 24px 48px !important;
 }
 
-/* Lista de posts (index) */
+/* Página inicial: lista de posts */
 .list.quarto-listing-default {
-  border-top: 1px solid var(--ink);
+  border-top: 1px solid var(--ink) !important;
+  margin-top: 12px !important;
 }
 
 .quarto-post {
+  background: transparent !important;
+  border: none !important;
   border-bottom: 1px solid var(--rule) !important;
   padding: 24px 0 !important;
-  margin-bottom: 0 !important;
+  margin: 0 !important;
 }
 
-.quarto-post .metadata {
+.quarto-post .metadata,
+.quarto-post .listing-date {
   font-family: 'JetBrains Mono', monospace !important;
   font-size: 11.5px !important;
   color: var(--muted) !important;
 }
 
 .quarto-post .listing-title {
+  font-family: 'Newsreader', Georgia, serif !important;
   font-size: 1.3rem !important;
   font-weight: 400 !important;
+  margin: 0 0 6px !important;
 }
 
 .quarto-post .listing-title a {
@@ -104,47 +147,176 @@ a:hover {
   color: var(--wine) !important;
 }
 
-.quarto-category {
+.quarto-post .listing-description {
+  font-family: 'Newsreader', Georgia, serif !important;
+  font-size: 0.98rem !important;
+  color: var(--muted) !important;
+  line-height: 1.55 !important;
+}
+
+/* Categorias (na home e no topo do post) */
+.quarto-categories,
+.listing-categories {
+  margin-top: 8px !important;
+}
+
+.quarto-category,
+.listing-category {
   font-family: 'JetBrains Mono', monospace !important;
-  font-size: 10.5px !important;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  font-size: 10px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
   border: 1px solid var(--rule) !important;
   color: var(--muted) !important;
   background: transparent !important;
   padding: 2px 8px !important;
 }
 
-.quarto-category:hover {
+.quarto-category:hover,
+.listing-category:hover {
   border-color: var(--wine) !important;
   color: var(--wine) !important;
 }
 
-/* Código e citações */
+/* Sidebar de categorias na home */
+.quarto-listing-category-title,
+.quarto-listing-category .category {
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 11px !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted) !important;
+}
+
+.quarto-listing-category .category.active,
+.quarto-listing-category .category:hover {
+  color: var(--wine) !important;
+}
+
+/* Post: código, citações e equações */
 pre, code {
   font-family: 'JetBrains Mono', monospace !important;
 }
 
-pre.sourceCode {
-  background: var(--surface) !important;
+pre.sourceCode,
+div.sourceCode {
+  background-color: var(--surface) !important;
   border: 1px solid var(--rule) !important;
+  color: var(--ink) !important;
+}
+
+div.sourceCode pre.sourceCode {
+  border: none !important;
   padding: 16px 18px !important;
   font-size: 12.6px !important;
 }
 
 blockquote {
   border-left: 2px solid var(--wine) !important;
-  padding-left: 1.25rem !important;
+  padding: 0.2rem 0 0.2rem 1.25rem !important;
+  margin: 1.8rem 0 !important;
   color: #46423D !important;
   font-style: italic;
 }
 
-/* Rodapé */
-.nav-footer {
+/* Notas de rodapé (bloco no fim do post + link + popover do mouse) */
+.footnote-ref {
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 0.7em !important;
+  color: var(--wine) !important;
+  border-bottom: none !important;
+}
+
+section.footnotes,
+.footnotes,
+.footnote-content {
+  background-color: var(--paper) !important;
   border-top: 1px solid var(--rule) !important;
-  background: var(--paper) !important;
+  margin-top: 48px !important;
+  padding-top: 20px !important;
+  font-size: 0.92rem !important;
+  line-height: 1.65 !important;
+  color: var(--muted) !important;
+}
+
+section.footnotes hr {
+  display: none !important;
+}
+
+section.footnotes ol {
+  padding-left: 1.2rem !important;
+}
+
+.footnote-back {
+  color: var(--wine) !important;
+  border-bottom: none !important;
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 0.85em !important;
+}
+
+/* Popover (Tippy) quando passa o mouse na nota de rodapé */
+.tippy-box,
+.tippy-content,
+.tippy-box[data-theme~='light-border'] {
+  background-color: var(--surface) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--rule) !important;
+  font-family: 'Newsreader', Georgia, serif !important;
+  font-size: 0.9rem !important;
+  line-height: 1.55 !important;
+}
+
+.tippy-arrow {
+  color: var(--surface) !important;
+}
+
+/* TOC (Nesta página / Contents) */
+#TOC,
+nav[role="doc-toc"] {
+  background: transparent !important;
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 11px !important;
+}
+
+#TOC a,
+nav[role="doc-toc"] a {
+  border-bottom: none !important;
+  color: var(--muted) !important;
+}
+
+#TOC a.active,
+nav[role="doc-toc"] a.active,
+#TOC a:hover {
+  color: var(--wine) !important;
+}
+
+/* Rodapé limpo, alinhado com o header e a coluna central */
+footer.footer,
+.nav-footer {
+  background-color: var(--paper) !important;
+  border-top: 1px solid var(--rule) !important;
+  max-width: var(--max-w) !important;
+  margin: 48px auto 0 !important;
+  padding: 20px 24px 32px !important;
   font-family: 'JetBrains Mono', monospace !important;
   font-size: 11px !important;
   color: var(--muted) !important;
-  padding: 20px 0 !important;
+}
+
+.nav-footer a {
+  color: var(--muted) !important;
+  border-bottom: none !important;
+}
+
+.nav-footer a:hover {
+  color: var(--wine) !important;
+}
+
+.nav-footer-left,
+.nav-footer-center,
+.nav-footer-right {
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 11px !important;
+  color: var(--muted) !important;
+  padding: 0 !important;
 }
