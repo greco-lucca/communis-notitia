@@ -1,0 +1,9 @@
+---
+title: "About"
+page-layout: article
+title-block-banner: false
+---
+
+*Communis Notitia* is a notebook of drafts, essays, and reading notes on cognitive sciences, Renaissance and seventeenth-century philosophy, language, music, and collective intelligence.
+
+Written by Lucca Gadelha Greco in Paris, France.
