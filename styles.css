@@ -7,7 +7,6 @@
   --wine: #7A2E2E;
   --max-w: 700px;
 
-  /* Sobrescreve variáveis nativas do Bootstrap 5 / Quarto */
   --bs-body-bg: #FAF8F4;
   --bs-body-color: #1E1D1B;
   --bs-body-font-family: 'Newsreader', Georgia, serif;
@@ -317,4 +316,40 @@ nav[role="doc-toc"] a.active,
   background-color: transparent !important;
   border: none !important;
   box-shadow: none !important;
+}
+
+#title-block-header .title {
+  font-family: 'Newsreader', Georgia, serif !important;
+  font-size: 2rem !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.02em !important;
+  margin-bottom: 0.4rem !important;
+  color: var(--ink) !important;
+}
+
+#title-block-header .subtitle {
+  font-family: 'Newsreader', Georgia, serif !important;
+  font-style: italic !important;
+  font-size: 1.08rem !important;
+  line-height: 1.5 !important;
+  color: var(--muted) !important;
+  padding-bottom: 1.25rem !important;
+  margin-bottom: 1.75rem !important;
+  border-bottom: 1px solid var(--rule) !important;
+}
+
+#quarto-document-content h2 {
+  font-size: 1.28rem !important;
+  font-weight: 500 !important;
+  margin-top: 2rem !important;
+  margin-bottom: 0.75rem !important;
+}
+
+#quarto-document-content ul {
+  padding-left: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+#quarto-document-content li {
+  margin-bottom: 0.35rem;
 }
