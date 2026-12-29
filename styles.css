@@ -1,4 +1,3 @@
-/* Communis Notitia — Papel & Tinta (override completo do Bootstrap/Cosmo) */
 :root {
   --paper: #FAF8F4;
   --surface: #F2EFE9;
@@ -36,7 +35,6 @@ main.content {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Remove fundos brancos que o Cosmo coloca em wrappers e cards */
 .page-layout-article .page-columns,
 #quarto-document-content,
 .quarto-title-block,
@@ -49,7 +47,6 @@ section.footnotes,
   background-color: transparent !important;
 }
 
-/* Tipografia */
 h1, h2, h3, h4, h5, h6,
 .navbar-brand,
 .quarto-title .title {
@@ -69,7 +66,6 @@ a:hover {
   border-bottom-color: var(--wine);
 }
 
-/* Header / Navbar */
 #quarto-header,
 .navbar {
   background-color: var(--paper) !important;
@@ -103,14 +99,12 @@ a:hover {
   text-decoration: underline !important;
 }
 
-/* Coluna estreita centralizada */
 #quarto-content {
   max-width: var(--max-w) !important;
   margin: 0 auto !important;
   padding: 32px 24px 48px !important;
 }
 
-/* Página inicial: lista de posts */
 .list.quarto-listing-default {
   border-top: 1px solid var(--ink) !important;
   margin-top: 12px !important;
@@ -154,7 +148,6 @@ a:hover {
   line-height: 1.55 !important;
 }
 
-/* Categorias (na home e no topo do post) */
 .quarto-categories,
 .listing-categories {
   margin-top: 8px !important;
@@ -178,7 +171,6 @@ a:hover {
   color: var(--wine) !important;
 }
 
-/* Sidebar de categorias na home */
 .quarto-listing-category-title,
 .quarto-listing-category .category {
   font-family: 'JetBrains Mono', monospace !important;
@@ -193,7 +185,6 @@ a:hover {
   color: var(--wine) !important;
 }
 
-/* Post: código, citações e equações */
 pre, code {
   font-family: 'JetBrains Mono', monospace !important;
 }
@@ -219,7 +210,6 @@ blockquote {
   font-style: italic;
 }
 
-/* Notas de rodapé (bloco no fim do post + link + popover do mouse) */
 .footnote-ref {
   font-family: 'JetBrains Mono', monospace !important;
   font-size: 0.7em !important;
@@ -254,7 +244,6 @@ section.footnotes ol {
   font-size: 0.85em !important;
 }
 
-/* Popover (Tippy) quando passa o mouse na nota de rodapé */
 .tippy-box,
 .tippy-content,
 .tippy-box[data-theme~='light-border'] {
@@ -270,7 +259,6 @@ section.footnotes ol {
   color: var(--surface) !important;
 }
 
-/* TOC (Nesta página / Contents) */
 #TOC,
 nav[role="doc-toc"] {
   background: transparent !important;
@@ -290,8 +278,6 @@ nav[role="doc-toc"] a.active,
   color: var(--wine) !important;
 }
 
-/* Rodapé limpo, alinhado com o header e a coluna central */
-footer.footer,
 .nav-footer {
   background-color: var(--paper) !important;
   border-top: 1px solid var(--rule) !important;
@@ -319,4 +305,16 @@ footer.footer,
   font-size: 11px !important;
   color: var(--muted) !important;
   padding: 0 !important;
+}
+
+.quarto-title-banner,
+#title-block-header,
+#quarto-margin-sidebar,
+.sidebar,
+.column-margin,
+.footnote {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
 }
