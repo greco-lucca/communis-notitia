@@ -9,6 +9,8 @@ website:
     background: "#FAF8F4"
     foreground: "#1E1D1B"
     right:
+      - text: "About"
+        href: about.qmd
       - text: "← Portfolio"
         href: "https://luccaggreco.github.io"
   page-footer:
@@ -26,6 +28,7 @@ format:
     link-external-newwindow: true
     include-in-header:
       text: |
+        <style>html,body{background:#FAF8F4;color:#1E1D1B;}</style>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet
