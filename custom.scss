@@ -31,6 +31,11 @@ $footer-fg: #66635E;
   box-shadow: none !important;
 }
 
+html {
+  scrollbar-gutter: stable;
+  overflow-y: scroll;
+}
+
 html,
 body,
 #quarto-content,
@@ -87,12 +92,21 @@ a:hover,
   text-underline-offset: 3px;
 }
 
-/* Header / Navbar */
-#quarto-header,
-.navbar {
+/* Header / Navbar estável entre todas as páginas */
+#quarto-header {
+  width: 100% !important;
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 100 !important;
   background-color: var(--paper) !important;
   border-bottom: 1px solid var(--ink) !important;
+}
+
+.navbar {
+  background-color: var(--paper) !important;
+  border-bottom: none !important;
   padding: 14px 0 !important;
+  min-height: 58px !important;
 }
 
 .navbar-container {
@@ -102,9 +116,10 @@ a:hover,
 }
 
 .navbar-brand {
-  font-weight: 600 !important;
-  font-size: 1.4rem !important;
+  font-weight: 400 !important;
+  font-size: 1.35rem !important;
   color: var(--ink) !important;
+  letter-spacing: -0.015em !important;
 }
 
 .navbar-nav .nav-link {
@@ -325,7 +340,4 @@ footer.footer,
 .nav-footer-center,
 .nav-footer-right {
   font-family: 'JetBrains Mono', monospace !important;
-  font-size: 11px !important;
-  color: var(--muted) !important;
-  padding: 0 !important;
-}
+  font
