@@ -369,3 +369,15 @@ nav[role="doc-toc"] a.active,
 #quarto-document-content li {
   margin-bottom: 0.35rem;
 }
+
+a,
+#quarto-document-content a {
+  text-decoration: none !important;
+  border-bottom: none !important;
+}
+
+a:hover,
+#quarto-document-content a:hover {
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
