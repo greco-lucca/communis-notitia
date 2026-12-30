@@ -22,7 +22,6 @@ website:
 format:
   html:
     theme: [cosmo, custom.scss]
-    css: styles.css
     toc: true
     toc-title: "Contents"
     code-fold: false
