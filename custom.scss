@@ -14,6 +14,7 @@ $navbar-fg: #1E1D1B;
 $footer-bg: #FAF8F4;
 $footer-fg: #66635E;
 
+/*-- scss:rules --*/
 :root {
   --paper: #FAF8F4;
   --surface: #F2EFE9;
@@ -22,13 +23,6 @@ $footer-fg: #66635E;
   --rule: #D8D4CC;
   --wine: #7A2E2E;
   --max-w: 700px;
-
-  --bs-body-bg: #FAF8F4;
-  --bs-body-color: #1E1D1B;
-  --bs-body-font-family: 'Newsreader', Georgia, serif;
-  --bs-border-color: #D8D4CC;
-  --bs-link-color: #7A2E2E;
-  --bs-link-hover-color: #5A1E1E;
 }
 
 * {
@@ -50,18 +44,26 @@ main.content {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Remove fundos brancos que o Bootstrap/Cosmo aplica em wrappers */
 .page-layout-article .page-columns,
 #quarto-document-content,
 .quarto-title-block,
 .quarto-title-banner,
+#title-block-header,
+#quarto-margin-sidebar,
+.sidebar,
+.column-margin,
 .quarto-listing,
 .listing-actions-group,
 section.footnotes,
-.footnotes {
+.footnotes,
+.footnote {
   background: transparent !important;
   background-color: transparent !important;
+  border-color: var(--rule) !important;
 }
 
+/* Tipografia */
 h1, h2, h3, h4, h5, h6,
 .navbar-brand,
 .quarto-title .title {
@@ -70,17 +72,22 @@ h1, h2, h3, h4, h5, h6,
   letter-spacing: -0.015em;
 }
 
-a {
+/* Links sem sublinhado nativo do Bootstrap */
+a,
+#quarto-document-content a {
   color: var(--wine);
-  text-decoration: none;
-  border-bottom: 1px solid rgba(122, 46, 46, 0.3);
+  text-decoration: none !important;
+  border-bottom: none !important;
 }
 
-a:hover {
+a:hover,
+#quarto-document-content a:hover {
   color: var(--wine);
-  border-bottom-color: var(--wine);
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
 }
 
+/* Header / Navbar */
 #quarto-header,
 .navbar {
   background-color: var(--paper) !important;
@@ -98,7 +105,6 @@ a:hover {
   font-weight: 600 !important;
   font-size: 1.4rem !important;
   color: var(--ink) !important;
-  border-bottom: none !important;
 }
 
 .navbar-nav .nav-link {
@@ -107,19 +113,48 @@ a:hover {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--wine) !important;
-  border-bottom: none !important;
 }
 
 .navbar-nav .nav-link:hover {
   text-decoration: underline !important;
 }
 
+/* Coluna estreita centralizada */
 #quarto-content {
   max-width: var(--max-w) !important;
   margin: 0 auto !important;
   padding: 32px 24px 48px !important;
 }
 
+/* Título e subtítulo (About e posts) */
+#title-block-header .title {
+  font-family: 'Newsreader', Georgia, serif !important;
+  font-size: 2rem !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.02em !important;
+  margin-bottom: 0.4rem !important;
+  color: var(--ink) !important;
+}
+
+#title-block-header .subtitle {
+  font-family: 'Newsreader', Georgia, serif !important;
+  font-style: italic !important;
+  font-size: 1.08rem !important;
+  line-height: 1.5 !important;
+  color: var(--muted) !important;
+  padding-bottom: 1.25rem !important;
+  margin-bottom: 1.75rem !important;
+  border-bottom: 1px solid var(--rule) !important;
+}
+
+#quarto-document-content h2 {
+  font-size: 1.28rem !important;
+  font-weight: 500 !important;
+  margin-top: 2rem !important;
+  margin-bottom: 0.75rem !important;
+}
+
+/* Página inicial: lista de posts */
 .list.quarto-listing-default {
   border-top: 1px solid var(--ink) !important;
   margin-top: 12px !important;
@@ -149,11 +184,11 @@ a:hover {
 
 .quarto-post .listing-title a {
   color: var(--ink) !important;
-  border-bottom: none !important;
 }
 
 .quarto-post .listing-title a:hover {
   color: var(--wine) !important;
+  text-decoration: none !important;
 }
 
 .quarto-post .listing-description {
@@ -163,6 +198,7 @@ a:hover {
   line-height: 1.55 !important;
 }
 
+/* Categorias (na home e nos posts) */
 .quarto-categories,
 .listing-categories {
   margin-top: 8px !important;
@@ -186,6 +222,7 @@ a:hover {
   color: var(--wine) !important;
 }
 
+/* Sidebar de categorias na home */
 .quarto-listing-category-title,
 .quarto-listing-category .category {
   font-family: 'JetBrains Mono', monospace !important;
@@ -200,6 +237,7 @@ a:hover {
   color: var(--wine) !important;
 }
 
+/* Código, citações e notas de rodapé */
 pre, code {
   font-family: 'JetBrains Mono', monospace !important;
 }
@@ -229,7 +267,6 @@ blockquote {
   font-family: 'JetBrains Mono', monospace !important;
   font-size: 0.7em !important;
   color: var(--wine) !important;
-  border-bottom: none !important;
 }
 
 section.footnotes,
@@ -248,17 +285,6 @@ section.footnotes hr {
   display: none !important;
 }
 
-section.footnotes ol {
-  padding-left: 1.2rem !important;
-}
-
-.footnote-back {
-  color: var(--wine) !important;
-  border-bottom: none !important;
-  font-family: 'JetBrains Mono', monospace !important;
-  font-size: 0.85em !important;
-}
-
 .tippy-box,
 .tippy-content,
 .tippy-box[data-theme~='light-border'] {
@@ -274,25 +300,8 @@ section.footnotes ol {
   color: var(--surface) !important;
 }
 
-#TOC,
-nav[role="doc-toc"] {
-  background: transparent !important;
-  font-family: 'JetBrains Mono', monospace !important;
-  font-size: 11px !important;
-}
-
-#TOC a,
-nav[role="doc-toc"] a {
-  border-bottom: none !important;
-  color: var(--muted) !important;
-}
-
-#TOC a.active,
-nav[role="doc-toc"] a.active,
-#TOC a:hover {
-  color: var(--wine) !important;
-}
-
+/* Rodapé alinhado com a coluna central */
+footer.footer,
 .nav-footer {
   background-color: var(--paper) !important;
   border-top: 1px solid var(--rule) !important;
@@ -306,7 +315,6 @@ nav[role="doc-toc"] a.active,
 
 .nav-footer a {
   color: var(--muted) !important;
-  border-bottom: none !important;
 }
 
 .nav-footer a:hover {
@@ -320,64 +328,4 @@ nav[role="doc-toc"] a.active,
   font-size: 11px !important;
   color: var(--muted) !important;
   padding: 0 !important;
-}
-
-.quarto-title-banner,
-#title-block-header,
-#quarto-margin-sidebar,
-.sidebar,
-.column-margin,
-.footnote {
-  background: transparent !important;
-  background-color: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
-}
-
-#title-block-header .title {
-  font-family: 'Newsreader', Georgia, serif !important;
-  font-size: 2rem !important;
-  font-weight: 500 !important;
-  letter-spacing: -0.02em !important;
-  margin-bottom: 0.4rem !important;
-  color: var(--ink) !important;
-}
-
-#title-block-header .subtitle {
-  font-family: 'Newsreader', Georgia, serif !important;
-  font-style: italic !important;
-  font-size: 1.08rem !important;
-  line-height: 1.5 !important;
-  color: var(--muted) !important;
-  padding-bottom: 1.25rem !important;
-  margin-bottom: 1.75rem !important;
-  border-bottom: 1px solid var(--rule) !important;
-}
-
-#quarto-document-content h2 {
-  font-size: 1.28rem !important;
-  font-weight: 500 !important;
-  margin-top: 2rem !important;
-  margin-bottom: 0.75rem !important;
-}
-
-#quarto-document-content ul {
-  padding-left: 1.2rem;
-  margin-top: 0.5rem;
-}
-
-#quarto-document-content li {
-  margin-bottom: 0.35rem;
-}
-
-a,
-#quarto-document-content a {
-  text-decoration: none !important;
-  border-bottom: none !important;
-}
-
-a:hover,
-#quarto-document-content a:hover {
-  text-decoration: underline !important;
-  text-underline-offset: 3px;
 }
