@@ -12,6 +12,6 @@ Written by Lucca Gadelha Greco in Paris, France.
 
 ## Links
 
-* [Portfolio](https://luccaggreco.github.io)
-* [GitHub](https://github.com/luccaggreco)
+* [Portfolio](https://greco-lucca.github.io)
+* [GitHub](https://github.com/greco-lucca)
 * [ORCID](https://orcid.org/0009-0006-9721-6829)
