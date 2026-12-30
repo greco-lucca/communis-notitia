@@ -30,12 +30,21 @@ format:
     include-in-header:
       text: |
         <style>
-          @view-transition { navigation: auto; }
           html, body { background: #FAF8F4 !important; color: #1E1D1B !important; }
           #quarto-header, .navbar { background: #FAF8F4 !important; border-bottom: 1px solid #1E1D1B !important; }
-          #quarto-content { max-width: 700px; margin: 0 auto; }
+          #quarto-content {
+            max-width: 700px;
+            margin: 0 auto;
+            opacity: 0;
+            transition: opacity 0.12s ease;
+          }
+          body.cn-ready #quarto-content { opacity: 1; }
         </style>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=optional" rel="stylesheet">
-        <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 6 C16.4 12.6 19.4 15.6 26 16 C19.4 16.4 16.4 19.4 16 26 C15.6 19.4 12.6 16.4 6 16 C12.6 15.6 15.6 12.6 16 6 Z' fill='%237A2E2E'/></svg>">
+        <script>
+          window.addEventListener('DOMContentLoaded', function () {
+            document.body.classList.add('cn-ready');
+          });
+          setTimeout(function () {
+            document.body.classList.add('cn-ready');
+          }, 400);
+        </script>
