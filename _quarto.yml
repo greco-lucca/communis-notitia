@@ -6,7 +6,7 @@ lang: en
 
 website:
   title: "Communis Notitia"
-  site-url: "https://luccaggreco.github.io/communis-notitia"
+  site-url: "https://greco-lucca.github.io/communis-notitia"
   navbar:
     background: "#FAF8F4"
     foreground: "#1E1D1B"
@@ -14,7 +14,7 @@ website:
       - text: "About"
         href: about.qmd
       - text: "← Portfolio"
-        href: "https://luccaggreco.github.io"
+        href: "https://greco-lucca.github.io"
   page-footer:
     left: "© 2027 Lucca Gadelha Greco"
     right: "Paris, France"
