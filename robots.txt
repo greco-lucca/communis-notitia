@@ -1,1 +1,1 @@
-Sitemap: https://luccaggreco.github.io/communis-notitia/sitemap.xml
+Sitemap: https://greco-lucca.github.io/communis-notitia/sitemap.xml
