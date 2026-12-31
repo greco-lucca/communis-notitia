@@ -8,6 +8,8 @@ website:
   title: "Communis Notitia"
   site-url: "https://greco-lucca.github.io/communis-notitia"
   navbar:
+    logo: logo.png
+    logo-alt: "Communis Notitia logo"
     background: "#FAF8F4"
     foreground: "#1E1D1B"
     right:
