@@ -5,6 +5,10 @@ date: 2026-12-31
 categories: [Philosophy, Cognition]
 lang: en
 ---
+> Language is a process of free creation; its laws and principles are fixed, but the manner in which the principles of generation are used is free and infinitely varied.
+>
+> — Noam Chomsky
+
 Nulla sapien ex, lobortis vitae nulla ac, sagittis dictum nulla. Donec congue augue ac tellus pulvinar semper. Aenean quis nisl iaculis, consectetur ante ut, finibus justo. 
 
 Integer vel neque a tortor scelerisque malesuada. Morbi eget sodales nisi. Nulla ac accumsan lectus, ac maximus turpis. 
