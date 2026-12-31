@@ -33,7 +33,7 @@ format:
       text: |
         <style>
           html, body { background: #FAF8F4 !important; color: #1E1D1B !important; }
-          #quarto-header { background: #FAF8F4 !important; border-bottom: 1px solid #1E1D1B !important; }
+          #quarto-header { background: #FAF8F4 !important; border-bottom: none !important; }
           #quarto-content { max-width: 700px; margin: 0 auto; }
         </style>
         <link rel="preconnect" href="https://fonts.googleapis.com">
