@@ -471,3 +471,34 @@ nav[role="doc-toc"] a.active,
     gap: 8px !important;
   }
 }
+
+/* Trava o tamanho da lupa (desktop e celular) */
+#quarto-header #quarto-search .aa-DetachedSearchButton,
+#quarto-header .aa-DetachedSearchButton {
+  padding: 2px 4px !important;
+  min-width: 0 !important;
+  height: auto !important;
+}
+
+#quarto-header #quarto-search svg,
+#quarto-header .aa-DetachedSearchButtonIcon,
+#quarto-header .aa-SubmitIcon,
+#quarto-header .quarto-search svg {
+  width: 14px !important;
+  height: 14px !important;
+  max-width: 14px !important;
+  max-height: 14px !important;
+}
+
+/* Trava o tamanho das três barrinhas do menu no celular */
+#quarto-header .navbar-toggler {
+  padding: 4px !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#quarto-header .navbar-toggler-icon {
+  width: 18px !important;
+  height: 18px !important;
+  background-size: 18px 18px !important;
+}
