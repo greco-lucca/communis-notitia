@@ -281,3 +281,42 @@ section.footnotes,
   border-top: 1px solid var(--rule) !important;
   margin-top: 48px !important;
 }
+
+/* Ícone da lupa (desktop e celular) — força tamanho no botão e no SVG */
+#quarto-header #quarto-search,
+#quarto-header .quarto-navbar-tools .quarto-navigation-tool {
+  font-size: 14px !important;
+}
+
+#quarto-header #quarto-search .aa-DetachedSearchButton,
+#quarto-header .aa-DetachedSearchButton {
+  width: auto !important;
+  height: auto !important;
+  padding: 2px 4px !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+#quarto-header #quarto-search svg,
+#quarto-header .aa-DetachedSearchButtonIcon,
+#quarto-header .aa-SubmitIcon,
+#quarto-header .quarto-search svg {
+  width: 14px !important;
+  height: 14px !important;
+  max-width: 14px !important;
+  max-height: 14px !important;
+}
+
+/* Botão e três barrinhas do menu no celular */
+#quarto-header .navbar-toggler {
+  padding: 4px !important;
+  border: none !important;
+  box-shadow: none !important;
+  font-size: 0.9rem !important;
+}
+
+#quarto-header .navbar-toggler-icon {
+  width: 18px !important;
+  height: 18px !important;
+  background-size: 18px 18px !important;
+}
