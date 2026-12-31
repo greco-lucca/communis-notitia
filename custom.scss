@@ -436,3 +436,26 @@ nav[role="doc-toc"] a.active,
     border: none !important;
   }
 }
+
+#quarto-search .aa-DetachedSearchButtonIcon,
+#quarto-search .aa-SubmitIcon,
+.quarto-search svg {
+  width: 15px !important;
+  height: 15px !important;
+}
+
+#quarto-search .aa-DetachedSearchButton {
+  padding: 2px 4px !important;
+}
+
+.navbar-toggler-icon {
+  width: 1.1rem !important;
+  height: 1.1rem !important;
+  background-size: 100% 100% !important;
+}
+
+.navbar-toggler {
+  padding: 4px 6px !important;
+  border: none !important;
+  box-shadow: none !important;
+}
