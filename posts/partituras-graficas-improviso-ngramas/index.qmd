@@ -26,4 +26,11 @@ def char_ngrams(text: str, n: int = 3) -> list[str]:
 print(char_ngrams("syntax", 3))
 ~~~
 
+```{mermaid}
+flowchart LR
+  A[Texto bruto] --> B[Tokenização]
+  B --> C[n-gramas de caracteres]
+  C --> D[Probabilidade condicional]
+```
+
 [^1]: Example footnote rendered cleanly at the bottom of the post. You can replace this text with any reference, citation, or side remark.
