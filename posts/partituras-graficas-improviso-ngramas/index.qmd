@@ -18,9 +18,12 @@ And add footnotes natively[^1].
 
 ## Python code block
 
-```python
+~~~python
 def char_ngrams(text: str, n: int = 3) -> list[str]:
     clean = f"_{text.strip().lower()}_"
     return [clean[i:i+n] for i in range(len(clean) - n + 1)]
 
 print(char_ngrams("syntax", 3))
+~~~
+
+[^1]: Example footnote rendered cleanly at the bottom of the post. You can replace this text with any reference, citation, or side remark.
