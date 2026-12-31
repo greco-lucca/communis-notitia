@@ -405,3 +405,34 @@ nav[role="doc-toc"] a.active,
 #quarto-document-content li {
   margin-bottom: 0.35rem;
 }
+
+@media (max-width: 768px) {
+  #quarto-header .navbar {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+
+  .navbar-brand-container,
+  .navbar-brand {
+    gap: 8px !important;
+    max-width: calc(100% - 56px) !important; /* evita encavalar no botão do menu */
+    white-space: nowrap !important;
+  }
+
+  .navbar-brand,
+  .navbar-brand:hover {
+    font-size: 1.12rem !important;
+  }
+
+  .navbar-logo {
+    height: 26px !important;
+    max-height: 26px !important;
+    transform: translateY(-2px) !important;
+  }
+
+  .navbar-toggler {
+    margin-left: auto !important;
+    padding: 4px 6px !important;
+    border: none !important;
+  }
+}
