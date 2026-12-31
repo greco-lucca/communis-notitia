@@ -33,4 +33,15 @@ flowchart LR
   C --> D[Probabilidade condicional]
 ```
 
+::: {.panel-tabset}
+## Python
+~~~python
+def char_ngrams(text, n=3):
+    return [text[i:i+n] for i in range(len(text) - n + 1)]
+~~~
+
+## Resultado
+`['syn', 'ynt', 'nta', 'tax']`
+:::
+
 [^1]: Example footnote rendered cleanly at the bottom of the post. You can replace this text with any reference, citation, or side remark.
