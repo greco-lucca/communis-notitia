@@ -32,13 +32,20 @@
     "href": "posts/partituras-graficas-improviso-ngramas/index.html#equations-and-footnotes",
     "title": "Graphic scores, improvisation, and n-grams: opening the notebook",
     "section": "Equations and footnotes",
-    "text": "Equations and footnotes\nYou can write equations directly in LaTeX, such as the conditional probability of a character \\(c_i\\) given a context of order \\(n-1\\):\n\\[P(c_i \\mid c_{i-n+1}^{i-1}) = \\frac{\\text{count}(c_{i-n+1}^i)}{\\text{count}(c_{i-n+1}^{i-1})}\\]\nAnd add footnotes natively[^1]."
+    "text": "Equations and footnotes\nYou can write equations directly in LaTeX, such as the conditional probability of a character \\(c_i\\) given a context of order \\(n-1\\):\n\\[P(c_i \\mid c_{i-n+1}^{i-1}) = \\frac{\\text{count}(c_{i-n+1}^i)}{\\text{count}(c_{i-n+1}^{i-1})}\\]\nAnd add footnotes natively1."
   },
   {
     "objectID": "posts/partituras-graficas-improviso-ngramas/index.html#python-code-block",
     "href": "posts/partituras-graficas-improviso-ngramas/index.html#python-code-block",
     "title": "Graphic scores, improvisation, and n-grams: opening the notebook",
     "section": "Python code block",
-    "text": "Python code block\n```python def char_ngrams(text: str, n: int = 3) -&gt; list[str]: clean = f”{text.strip().lower()}” return [clean[i:i+n] for i in range(len(clean) - n + 1)]\nprint(char_ngrams(“syntax”, 3))"
+    "text": "Python code block\ndef char_ngrams(text: str, n: int = 3) -&gt; list[str]:\n    clean = f\"_{text.strip().lower()}_\"\n    return [clean[i:i+n] for i in range(len(clean) - n + 1)]\n\nprint(char_ngrams(\"syntax\", 3))"
+  },
+  {
+    "objectID": "posts/partituras-graficas-improviso-ngramas/index.html#footnotes",
+    "href": "posts/partituras-graficas-improviso-ngramas/index.html#footnotes",
+    "title": "Graphic scores, improvisation, and n-grams: opening the notebook",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nExample footnote rendered cleanly at the bottom of the post. You can replace this text with any reference, citation, or side remark.↩︎"
   }
 ]
