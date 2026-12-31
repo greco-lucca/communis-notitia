@@ -1,5 +1,5 @@
 /*-- scss:defaults --*/
-/* Variáveis principais do tema Quarto/Bootstrap (Paleta Papel & Tinta) */
+/* Variáveis principais do tema Quarto/Bootstrap (Papel & Tinta) */
 $body-bg: #FAF8F4;
 $body-color: #1E1D1B;
 $link-color: #7A2E2E;
@@ -16,7 +16,7 @@ $footer-bg: #FAF8F4;
 $footer-fg: #66635E;
 
 /*-- scss:rules --*/
-/* Variáveis CSS reutilizáveis ao longo do arquivo */
+/* Variáveis CSS globais */
 :root {
   --paper: #FAF8F4;
   --surface: #F2EFE9;
@@ -34,20 +34,20 @@ $footer-fg: #66635E;
   --bs-link-hover-color: #5A1E1E;
 }
 
-/* Reset global: remove cantos arredondados e sombras em todo o site */
+/* Reset global: remove cantos arredondados e sombras */
 * {
   box-sizing: border-box;
   border-radius: 0 !important;
   box-shadow: none !important;
 }
 
-/* Reserva espaço fixo para a barra de rolagem (evita pulo lateral ao trocar de página) */
+/* Mantém espaço fixo para a barra de rolagem */
 html {
   scrollbar-gutter: stable;
   overflow-y: scroll;
 }
 
-/* Tipografia, fundo e cor base do corpo do texto */
+/* Tipografia, cores e fundo do corpo */
 html,
 body,
 #quarto-content,
@@ -61,7 +61,7 @@ main.content {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Remove fundos brancos herdados do Bootstrap em blocos internos */
+/* Remove fundos herdados de seções internas */
 .page-layout-article .page-columns,
 #quarto-document-content,
 .quarto-title-block,
@@ -74,7 +74,7 @@ section.footnotes,
   background-color: transparent !important;
 }
 
-/* Fonte e espaçamento dos títulos */
+/* Títulos em Newsreader */
 h1, h2, h3, h4, h5, h6,
 .navbar-brand,
 .quarto-title .title {
@@ -83,7 +83,7 @@ h1, h2, h3, h4, h5, h6,
   letter-spacing: -0.015em;
 }
 
-/* Estilo dos links no corpo do texto (vinho com sublinhado sutil) */
+/* Links no corpo do texto */
 a {
   color: var(--wine);
   text-decoration: none;
@@ -96,7 +96,7 @@ a:hover {
   border-bottom-color: var(--wine);
 }
 
-/* Cabeçalho fixo no topo durante a rolagem, sem linha divisória */
+/* Cabeçalho fixo no topo, sem borda inferior */
 #quarto-header {
   width: 100% !important;
   position: sticky !important;
@@ -106,14 +106,14 @@ a:hover {
   border-bottom: none !important;
 }
 
-/* Espaçamento interno e fundo da barra de navegação */
+/* Barra de navegação */
 .navbar {
   background-color: var(--paper) !important;
   border-bottom: none !important;
   padding: 14px 0 !important;
 }
 
-/* Centraliza o conteúdo da navbar na mesma largura máxima dos posts */
+/* Container central da navbar */
 .navbar-container {
   max-width: var(--max-w) !important;
   margin: 0 auto !important;
@@ -130,7 +130,7 @@ a:hover {
   border-bottom: none !important;
 }
 
-/* Links do menu superior (About, etc.) em JetBrains Mono */
+/* Links do menu superior (About, etc.) */
 .navbar-nav .nav-link {
   font-family: 'JetBrains Mono', monospace !important;
   font-size: 11px !important;
@@ -144,20 +144,19 @@ a:hover {
   text-decoration: underline !important;
 }
 
-/* Container central de conteúdo (largura de leitura) */
+/* Container principal de conteúdo */
 #quarto-content {
   max-width: var(--max-w) !important;
   margin: 0 auto !important;
   padding: 32px 24px 48px !important;
 }
 
-/* Linha superior da lista de posts na página inicial */
+/* Listagem de posts na página inicial */
 .list.quarto-listing-default {
   border-top: 1px solid var(--ink) !important;
   margin-top: 12px !important;
 }
 
-/* Cada item de post na listagem da home */
 .quarto-post {
   background: transparent !important;
   border: none !important;
@@ -166,7 +165,6 @@ a:hover {
   margin: 0 !important;
 }
 
-/* Data/metadados dos posts na listagem */
 .quarto-post .metadata,
 .quarto-post .listing-date {
   font-family: 'JetBrains Mono', monospace !important;
@@ -174,7 +172,6 @@ a:hover {
   color: var(--muted) !important;
 }
 
-/* Título de cada post na listagem */
 .quarto-post .listing-title {
   font-family: 'Newsreader', Georgia, serif !important;
   font-size: 1.3rem !important;
@@ -191,7 +188,6 @@ a:hover {
   color: var(--wine) !important;
 }
 
-/* Descrição curta (resumo) de cada post na listagem */
 .quarto-post .listing-description {
   font-family: 'Newsreader', Georgia, serif !important;
   font-size: 0.98rem !important;
@@ -199,7 +195,7 @@ a:hover {
   line-height: 1.55 !important;
 }
 
-/* Espaçamento e visual das tags/categorias */
+/* Categorias/tags dos posts */
 .quarto-categories,
 .listing-categories {
   margin-top: 8px !important;
@@ -256,7 +252,7 @@ div.sourceCode pre.sourceCode {
   font-size: 12.6px !important;
 }
 
-/* Citações em bloco (>) com barra lateral vinho e itálico */
+/* Citações em bloco (>) */
 blockquote {
   border-left: 2px solid var(--wine) !important;
   padding: 0.2rem 0 0.2rem 1.25rem !important;
@@ -265,7 +261,7 @@ blockquote {
   font-style: italic;
 }
 
-/* Número sobrescrito das notas de rodapé no texto */
+/* Notas de rodapé (referência no texto e seção no final) */
 .footnote-ref {
   font-family: 'JetBrains Mono', monospace !important;
   font-size: 0.7em !important;
@@ -273,50 +269,198 @@ blockquote {
   border-bottom: none !important;
 }
 
-/* Seção de notas de rodapé no final do post */
 section.footnotes,
 .footnotes,
 .footnote-content {
   background-color: var(--paper) !important;
   border-top: 1px solid var(--rule) !important;
   margin-top: 48px !important;
+  padding-top: 20px !important;
+  font-size: 0.92rem !important;
+  line-height: 1.65 !important;
+  color: var(--muted) !important;
 }
 
-/* Ícone da lupa (desktop e celular) — força tamanho no botão e no SVG */
-#quarto-header #quarto-search,
-#quarto-header .quarto-navbar-tools .quarto-navigation-tool {
-  font-size: 14px !important;
+section.footnotes hr {
+  display: none !important;
 }
 
-#quarto-header #quarto-search .aa-DetachedSearchButton,
-#quarto-header .aa-DetachedSearchButton {
-  width: auto !important;
-  height: auto !important;
-  padding: 2px 4px !important;
+section.footnotes ol {
+  padding-left: 1.2rem !important;
+}
+
+.footnote-back {
+  color: var(--wine) !important;
+  border-bottom: none !important;
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 0.85em !important;
+}
+
+/* Pop-up das notas de rodapé (Tippy) */
+.tippy-box,
+.tippy-content,
+.tippy-box[data-theme~='light-border'] {
+  background-color: var(--surface) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--rule) !important;
+  font-family: 'Newsreader', Georgia, serif !important;
+  font-size: 0.9rem !important;
+  line-height: 1.55 !important;
+}
+
+.tippy-arrow {
+  color: var(--surface) !important;
+}
+
+/* Sumário automático (TOC) */
+#TOC,
+nav[role="doc-toc"] {
   background: transparent !important;
-  border: none !important;
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 11px !important;
 }
 
-#quarto-header #quarto-search svg,
-#quarto-header .aa-DetachedSearchButtonIcon,
-#quarto-header .aa-SubmitIcon,
-#quarto-header .quarto-search svg {
-  width: 14px !important;
-  height: 14px !important;
-  max-width: 14px !important;
-  max-height: 14px !important;
+#TOC a,
+nav[role="doc-toc"] a {
+  border-bottom: none !important;
+  color: var(--muted) !important;
 }
 
-/* Botão e três barrinhas do menu no celular */
-#quarto-header .navbar-toggler {
-  padding: 4px !important;
+#TOC a.active,
+nav[role="doc-toc"] a.active,
+#TOC a:hover {
+  color: var(--wine) !important;
+}
+
+/* Rodapé geral do site */
+.nav-footer {
+  background-color: var(--paper) !important;
+  border-top: 1px solid var(--rule) !important;
+  max-width: var(--max-w) !important;
+  margin: 48px auto 0 !important;
+  padding: 20px 24px 32px !important;
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 11px !important;
+  color: var(--muted) !important;
+}
+
+.nav-footer a {
+  color: var(--muted) !important;
+  border-bottom: none !important;
+}
+
+.nav-footer a:hover {
+  color: var(--wine) !important;
+}
+
+.nav-footer-left,
+.nav-footer-center,
+.nav-footer-right {
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 11px !important;
+  color: var(--muted) !important;
+  padding: 0 !important;
+}
+
+/* Limpeza de fundos e bordas em cabeçalho de artigo e margens */
+.quarto-title-banner,
+#title-block-header,
+#quarto-margin-sidebar,
+.sidebar,
+.column-margin,
+.footnote {
+  background: transparent !important;
+  background-color: transparent !important;
   border: none !important;
   box-shadow: none !important;
-  font-size: 0.9rem !important;
 }
 
+/* Título e subtítulo dentro do post */
+#title-block-header .title {
+  font-family: 'Newsreader', Georgia, serif !important;
+  font-size: 2rem !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.02em !important;
+  margin-bottom: 0.4rem !important;
+  color: var(--ink) !important;
+}
+
+#title-block-header .subtitle {
+  font-family: 'Newsreader', Georgia, serif !important;
+  font-style: italic !important;
+  font-size: 1.08rem !important;
+  line-height: 1.5 !important;
+  color: var(--muted) !important;
+  padding-bottom: 1.25rem !important;
+  margin-bottom: 1.75rem !important;
+  border-bottom: 1px solid var(--rule) !important;
+}
+
+/* Subtítulos (h2) e listas dentro dos posts */
+#quarto-document-content h2 {
+  font-size: 1.28rem !important;
+  font-weight: 500 !important;
+  margin-top: 2rem !important;
+  margin-bottom: 0.75rem !important;
+}
+
+#quarto-document-content ul {
+  padding-left: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+#quarto-document-content li {
+  margin-bottom: 0.35rem;
+}
+
+/* Ajustes responsivos do cabeçalho no celular */
+@media (max-width: 768px) {
+  #quarto-header .navbar {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+
+  .navbar-brand-container,
+  .navbar-brand {
+    max-width: calc(100% - 56px) !important;
+    white-space: nowrap !important;
+  }
+
+  .navbar-brand,
+  .navbar-brand:hover {
+    font-size: 1.12rem !important;
+  }
+
+  .navbar-toggler {
+    margin-left: auto !important;
+    padding: 4px 6px !important;
+    border: none !important;
+  }
+}
+
+/* Ícone da lupa (desktop e celular) */
+#quarto-header #quarto-search .aa-DetachedSearchButtonIcon,
+#quarto-header #quarto-search .aa-SubmitIcon,
+#quarto-header .quarto-search svg {
+  width: 15px !important;
+  height: 15px !important;
+  max-width: 15px !important;
+  max-height: 15px !important;
+}
+
+#quarto-header #quarto-search .aa-DetachedSearchButton {
+  padding: 2px 4px !important;
+}
+
+/* Botão e ícone das três barrinhas do menu no celular */
 #quarto-header .navbar-toggler-icon {
   width: 18px !important;
   height: 18px !important;
   background-size: 18px 18px !important;
+}
+
+#quarto-header .navbar-toggler {
+  padding: 4px 6px !important;
+  border: none !important;
+  box-shadow: none !important;
 }
