@@ -108,16 +108,19 @@ a:hover {
   display: inline-flex !important;
   align-items: center !important;
   gap: 10px !important;
+  line-height: 1 !important;
 }
 
 .navbar-logo {
-  height: 28px !important;
-  max-height: 28px !important;
+  height: 36px !important;
+  max-height: 36px !important;
   width: auto !important;
   margin: 0 !important;
   padding: 0 !important;
+  display: block !important;
   mix-blend-mode: multiply;
   opacity: 0.9;
+  transform: translateY(-3px); /* sobe a flor para alinhar visualmente com o título */
 }
 
 .navbar-container {
