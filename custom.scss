@@ -416,23 +416,26 @@ nav[role="doc-toc"] a.active,
 /* Ajustes responsivos do cabeçalho no celular */
 @media (max-width: 768px) {
   #quarto-header .navbar {
-    padding-left: 12px !important;
-    padding-right: 12px !important;
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+    flex-wrap: nowrap !important;
   }
 
   .navbar-brand-container,
   .navbar-brand {
-    max-width: calc(100% - 56px) !important;
+    max-width: none !important;
+    overflow: visible !important;
     white-space: nowrap !important;
+    margin-right: auto !important;
   }
 
   .navbar-brand,
   .navbar-brand:hover {
-    font-size: 1.12rem !important;
+    font-size: 1.15rem !important;
   }
 
   .navbar-toggler {
-    margin-left: auto !important;
+    margin-left: 8px !important;
     padding: 4px 6px !important;
     border: none !important;
   }
