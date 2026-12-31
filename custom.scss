@@ -416,54 +416,58 @@ nav[role="doc-toc"] a.active,
 /* Ajustes responsivos do cabeçalho no celular */
 @media (max-width: 768px) {
   #quarto-header .navbar {
-    padding-left: 14px !important;
-    padding-right: 14px !important;
-    flex-wrap: nowrap !important;
+    padding: 12px 14px !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
   }
 
-  .navbar-brand-container,
-  .navbar-brand {
-    max-width: none !important;
-    overflow: visible !important;
-    white-space: nowrap !important;
-    margin-right: auto !important;
+  /* Mantém menu (≡), título e lupa alinhados sem sobreposição */
+  #quarto-header .navbar-container {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 0 !important;
+    gap: 8px !important;
   }
 
-  .navbar-brand,
-  .navbar-brand:hover {
-    font-size: 1.15rem !important;
-  }
-
-  .navbar-toggler {
-    margin-left: 8px !important;
-    padding: 4px 6px !important;
+  #quarto-header .navbar-toggler {
+    order: 1 !important;
+    margin: 0 !important;
+    padding: 4px !important;
     border: none !important;
   }
-}
 
-/* Ícone da lupa (desktop e celular) */
-#quarto-header #quarto-search .aa-DetachedSearchButtonIcon,
-#quarto-header #quarto-search .aa-SubmitIcon,
-#quarto-header .quarto-search svg {
-  width: 15px !important;
-  height: 15px !important;
-  max-width: 15px !important;
-  max-height: 15px !important;
-}
+  #quarto-header .navbar-brand-container,
+  #quarto-header .navbar-brand {
+    order: 2 !important;
+    margin: 0 auto 0 6px !important;
+    padding: 0 !important;
+    max-width: none !important;
+    white-space: nowrap !important;
+    font-size: 1.15rem !important;
+    line-height: 1.1 !important;
+  }
 
-#quarto-header #quarto-search .aa-DetachedSearchButton {
-  padding: 2px 4px !important;
-}
+  #quarto-header #quarto-search {
+    order: 3 !important;
+    position: static !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
 
-/* Botão e ícone das três barrinhas do menu no celular */
-#quarto-header .navbar-toggler-icon {
-  width: 18px !important;
-  height: 18px !important;
-  background-size: 18px 18px !important;
-}
+  /* Garante que ABOUT e PORTFOLIO fiquem embaixo quando o menu abrir */
+  #quarto-header .navbar-collapse {
+    order: 4 !important;
+    flex-basis: 100% !important;
+    width: 100% !important;
+    padding-top: 10px !important;
+    text-align: left !important;
+  }
 
-#quarto-header .navbar-toggler {
-  padding: 4px 6px !important;
-  border: none !important;
-  box-shadow: none !important;
+  #quarto-header .navbar-nav {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+  }
 }
