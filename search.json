@@ -46,7 +46,7 @@
     "href": "posts/partituras-graficas-improviso-ngramas/index.html#python-code-block",
     "title": "Graphic scores, improvisation, and n-grams: opening the notebook",
     "section": "Python code block",
-    "text": "Python code block\ndef char_ngrams(text: str, n: int = 3) -&gt; list[str]:\n    clean = f\"_{text.strip().lower()}_\"\n    return [clean[i:i+n] for i in range(len(clean) - n + 1)]\n\nprint(char_ngrams(\"syntax\", 3))\n\n\n\n\n\n\nflowchart LR\n  A[Texto bruto] --&gt; B[Tokenização]\n  B --&gt; C[n-gramas de caracteres]\n  C --&gt; D[Probabilidade condicional]"
+    "text": "Python code block\ndef char_ngrams(text: str, n: int = 3) -&gt; list[str]:\n    clean = f\"_{text.strip().lower()}_\"\n    return [clean[i:i+n] for i in range(len(clean) - n + 1)]\n\nprint(char_ngrams(\"syntax\", 3))\n\n\n\n\n\n\nflowchart LR\n  A[Texto bruto] --&gt; B[Tokenização]\n  B --&gt; C[n-gramas de caracteres]\n  C --&gt; D[Probabilidade condicional]\n\n\n\n\n\n\n\nPythonResultado\n\n\ndef char_ngrams(text, n=3):\n    return [text[i:i+n] for i in range(len(text) - n + 1)]\n\n\n['syn', 'ynt', 'nta', 'tax']"
   },
   {
     "objectID": "posts/partituras-graficas-improviso-ngramas/index.html#footnotes",
