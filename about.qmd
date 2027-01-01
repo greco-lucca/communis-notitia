@@ -9,9 +9,3 @@ toc: false
 *Communis Notitia* is a personal notebook of drafts, essays, and reading notes exploring the intersections between cognitive sciences, Renaissance and seventeenth-century philosophy, computational linguistics, music, and collective intelligence.
 
 Written by Lucca Gadelha Greco in Paris, France.
-
-## Links
-
-* [Portfolio](https://greco-lucca.github.io)
-* [GitHub](https://github.com/greco-lucca)
-* [ORCID](https://orcid.org/0009-0006-9721-6829)
